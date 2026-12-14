@@ -37,69 +37,6 @@
     }
   },
   {
-    "id": "INV-1775095408586",
-    "createdAt": "2026-04-02T02:03:28.586Z",
-    "investorName": "El Burro",
-    "investorId": "1017168178",
-    "amount": 20000001,
-    "currency": "COP",
-    "term": 12,
-    "startDate": "2026-01-01",
-    "maturityDate": "2027-01-01",
-    "paymentMethod": "maturity",
-    "monthlyRate": 0.01,
-    "notes": "",
-    "status": "active",
-    "cashflows": [
-      {
-        "date": "2026-11-14",
-        "type": "principal+interest",
-        "amount": 28432976,
-        "description": "Abono parcial",
-        "interestComponent": 5232977,
-        "principalComponent": 23199999,
-        "partial": true,
-        "paid": true,
-        "paidDate": "2026-11-14",
-        "recordedAt": "2026-11-25T03:05:48.228Z",
-        "balance": 24000001
-      },
-      {
-        "date": "2026-11-25",
-        "type": "principal",
-        "amount": 4000000,
-        "description": "Abono parcial",
-        "interestComponent": 0,
-        "principalComponent": 4000000,
-        "partial": true,
-        "paid": true,
-        "paidDate": "2026-11-25",
-        "recordedAt": "2026-11-25T03:33:45.270Z",
-        "note": "Condonados, cuenta Julieta y el burro y quedó en 20M outstanding, quedaban 24 entonces se pagan 4M",
-        "balance": 20000001
-      },
-      {
-        "date": "2027-01-01",
-        "type": "principal+interest",
-        "amount": 20000001,
-        "description": "Maturity payment",
-        "interestComponent": 0,
-        "principalComponent": 20000001,
-        "balance": 0
-      }
-    ],
-    "originalAmount": 47200000,
-    "condonations": [
-      {
-        "date": "2026-11-24",
-        "amount": 79735,
-        "full": true,
-        "recordedAt": "2026-11-25T03:17:25.239Z",
-        "note": "Condonación total de intereses"
-      }
-    ]
-  },
-  {
     "id": "INV-1775784224767",
     "createdAt": "2026-04-10T01:23:44.767Z",
     "investorName": "Camilo",
