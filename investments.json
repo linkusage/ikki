@@ -426,7 +426,7 @@
     "maturityDate": "2026-12-08",
     "paymentMethod": "maturity",
     "monthlyRate": 0.012,
-    "status": "active",
+    "status": "paid",
     "cashflows": [
       {
         "date": "2026-12-08",
@@ -435,13 +435,21 @@
         "description": "Maturity payment",
         "interestComponent": 52097.86,
         "principalComponent": 2122000,
-        "balance": 0
+        "balance": 0,
+        "paid": true,
+        "paidDate": "2026-12-18"
       }
     ],
     "renewedFrom": [
       "INV-1775784224767"
     ],
-    "notes": "Renewal of INV-1775784224767 · principal 2.000.000 · accrued 122.000 capitalized"
+    "notes": "Renewal of INV-1775784224767 · principal 2.000.000 · accrued 122.000 capitalized",
+    "settlement": {
+      "type": "paid",
+      "date": "2026-12-18",
+      "principal": 2122000,
+      "interest": 52097.86
+    }
   },
   {
     "id": "INV-1793845944046",
