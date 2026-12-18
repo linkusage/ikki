@@ -173,7 +173,7 @@
     "paymentMethod": "maturity",
     "monthlyRate": 0.01,
     "notes": "",
-    "status": "active",
+    "status": "renewed",
     "cashflows": [
       {
         "date": "2026-12-09",
@@ -182,9 +182,20 @@
         "description": "Maturity payment",
         "interestComponent": 625769.24,
         "principalComponent": 10000000,
-        "balance": 0
+        "balance": 0,
+        "paid": true,
+        "paidDate": "2026-12-18"
       }
-    ]
+    ],
+    "settlement": {
+      "type": "renewed",
+      "date": "2026-12-18",
+      "principal": 10000000,
+      "interest": 625769,
+      "renewedInto": "INV-1797609746373",
+      "interestCapitalized": 0,
+      "interestPaidOut": 625769
+    }
   },
   {
     "id": "INV-1781112717791",
@@ -476,5 +487,34 @@
         "balance": 0
       }
     ]
+  },
+  {
+    "id": "INV-1797609746373",
+    "createdAt": "2026-12-18T16:02:26.373Z",
+    "investorName": "Juan Pablo Giraldo Marín",
+    "investorId": "1 112786143",
+    "amount": 10000000,
+    "currency": "COP",
+    "term": 1,
+    "startDate": "2026-12-31",
+    "maturityDate": "2027-01-31",
+    "paymentMethod": "maturity",
+    "monthlyRate": 0.013000000000000001,
+    "status": "active",
+    "cashflows": [
+      {
+        "date": "2027-01-31",
+        "type": "principal+interest",
+        "amount": 10134362.32,
+        "description": "Maturity payment",
+        "interestComponent": 134362.32,
+        "principalComponent": 10000000,
+        "balance": 0
+      }
+    ],
+    "renewedFrom": [
+      "INV-1781043512126"
+    ],
+    "notes": "Renewal of INV-1781043512126 · principal 10.000.000 · accrued 625.769 paid out"
   }
 ]
