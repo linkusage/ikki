@@ -215,19 +215,11 @@
       {
         "date": "2027-06-10",
         "type": "principal+interest",
-        "amount": 11283209.96,
+        "amount": 11286952.94,
         "description": "Maturity payment",
-        "interestComponent": 1283209.96,
+        "interestComponent": 1286952.94,
         "principalComponent": 10000000,
         "balance": 0
-      }
-    ],
-    "condonations": [
-      {
-        "date": "2026-12-29",
-        "amount": 3546,
-        "full": false,
-        "recordedAt": "2026-12-29T20:22:04.131Z"
       }
     ]
   },
