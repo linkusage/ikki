@@ -210,18 +210,30 @@
     "paymentMethod": "maturity",
     "monthlyRate": 0.01,
     "notes": "",
-    "status": "active",
+    "status": "paid",
     "cashflows": [
       {
-        "date": "2027-06-10",
+        "date": "2026-12-28",
         "type": "principal+interest",
-        "amount": 11286952.94,
-        "description": "Maturity payment",
-        "interestComponent": 1286952.94,
+        "amount": 10689397,
+        "description": "Early settlement",
+        "interestComponent": 689397,
         "principalComponent": 10000000,
-        "balance": 0
+        "balance": 0,
+        "paid": true,
+        "paidDate": "2026-12-28"
       }
-    ]
+    ],
+    "settlement": {
+      "type": "paid",
+      "date": "2026-12-28",
+      "principal": 10000000,
+      "interest": 689397,
+      "note": "Se liquida a petición del inversionista",
+      "early": true,
+      "calculatedInterest": 689397,
+      "scheduledInterest": 1286952.94
+    }
   },
   {
     "id": "INV-1784089542481",
